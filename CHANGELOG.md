@@ -2,8 +2,12 @@
 - Enhancements
   - Added support for `retakeIfFaceNotPresent` on error code 22 (face not present)
 - Bug Fixes
+  - Fixed alert text constraint issues
+  - Fixed the doc capture text config missing, and added support for the `docCapture_docNotFound` key
   - Fixed slow frames in selfie capture on iOS 27
   - Fixed corrupted analytics timestamps when the device uses a 12-hour clock
+- Deprecations
+  - Deprecated initialization using appId and appKey
 #### 6.10.0 [10 Nov 2026]
 - Enhancements
   - Add backend checks for light probe checks

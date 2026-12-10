@@ -330,7 +330,7 @@ SWIFT_CLASS("_TtC12HyperSnapSDK16HVAlertTextLabel")
 @interface HVAlertTextLabel : UILabel
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)aDecoder OBJC_DESIGNATED_INITIALIZER;
 - (void)drawTextInRect:(CGRect)rect;
-@property (nonatomic, readonly) CGSize intrinsicContentSize;
+- (CGRect)textRectForBounds:(CGRect)bounds limitedToNumberOfLines:(NSInteger)numberOfLines SWIFT_WARN_UNUSED_RESULT;
 - (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
 @end
 
